@@ -20,11 +20,11 @@ Email: Keeganburt24@gmail.com
 
 Areas of Interest:
 
-Technology Consulting
-Cybersecurity
-Business Analysis
-Solutions Engineering
-Data Analytics
-Client Success & Relationship Management
+Technology Consulting,
+Cybersecurity,
+Business Analysis,
+Solutions Engineering,
+Data Analytics,
+Client Success & Relationship Management.
 
 Thank you for visiting my profile and taking the time to learn more about my background.
