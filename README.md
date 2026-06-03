@@ -18,7 +18,8 @@ LinkedIn: www.linkedin.com/in/keegan-burt-7b078b292
 
 Email: Keeganburt24@gmail.com
 
-Areas of Interest
+Areas of Interest:
+
 Technology Consulting
 Cybersecurity
 Business Analysis
