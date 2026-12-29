@@ -4,7 +4,7 @@ This repository contains my current resume and provides quick access to my profe
 
 About Me
 
-I am a recent Management Information Systems graduate from the University of Georgia with a concentration in Cybersecurity. My interests include technology consulting, business solutions, cybersecurity, data analytics, and client-focused problem solving.
+I am a Management Information Systems graduate from the University of Georgia. My interests include technology consulting, business solutions, cybersecurity, data analytics, and client-focused problem solving.
 
 Through internships, consulting projects, and leadership experiences, I have developed a strong foundation in technology, communication, and relationship-building. I am passionate about helping organizations solve business challenges through innovative technology solutions.
 
